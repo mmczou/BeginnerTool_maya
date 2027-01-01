@@ -1,3 +1,4 @@
+界面
 <img width="799" height="1179" alt="image" src="https://github.com/user-attachments/assets/08e6c03f-c554-4f32-8313-46c949a6c24e" />
 
 拖入 Maya 视口即用的项目交付前检查插件，覆盖 **UV、模型网格、坐标、材质共 21 项检测**，并提供检查汇总报告、批量重命名、批量导出 FBX、便携指令与病毒防护。
